@@ -1,0 +1,46 @@
+.play-page { margin: 0; padding: 0; overflow: hidden; overscroll-behavior: none; background: #080e16; }
+#game-hall { position: fixed; inset: 0; display: grid; grid-template-rows: calc(48px + env(safe-area-inset-top, 0px)) minmax(0, 1fr); height: 100vh; height: 100dvh; }
+.hall-toolbar { display: flex; gap: 18px; align-items: center; min-width: 0; padding: env(safe-area-inset-top, 0px) max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); border-bottom: 1px solid #344437; background: #101913; z-index: 5; }
+.hall-back { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; color: #afeac1; font-size: 12px; white-space: nowrap; }
+.hall-toolbar h1 { font-size: 13px; font-weight: 500; letter-spacing: 1px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.hall-actions { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+.hall-actions button { min-height: 36px; padding: 6px 12px; border: 1px solid #35443a; border-radius: 5px; font-size: 11px; color: #c2d9c8; background: #1e2a22; }
+.hall-actions button:hover, .hall-back:hover { color: #fff; }
+.game-viewport { grid-row: 2; position: relative; min-height: 0; min-width: 0; overflow: hidden; padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); background: #080e16; }
+#game-frame { display: block; width: 100%; height: 100%; border: 0; background: #080e16; }
+.launch-panel { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 24px; overflow: auto; background: linear-gradient(#081311d9, #081311f5), var(--game-cover, none) center / cover; }
+.launch-card { width: min(520px, 100%); margin: auto; padding: 29px; background: #14231cf0; border: 1px solid #4e6a55; border-radius: 12px; box-shadow: 0 24px 100px #0007; text-align: center; }
+.launch-card h2 { font-size: 32px; font-weight: 600; letter-spacing: 2px; margin: 13px 0; }
+#load-status { font-size: 13px; line-height: 1.8; color: #b7cabe; min-height: 47px; }
+.launch-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+.launch-actions .button { min-width: 150px; }
+#enter-game:disabled { opacity: .45; cursor: wait; transform: none; }
+.launch-note { font-size: 11px; color: #91a99a; line-height: 1.9; margin-top: 18px; }
+.direct-game { font-size: 11px; color: #c7d7bd; margin-top: 17px; }
+.launch-return { display: flex; justify-content: center; margin-top: 17px; font-size: 11px; color: #93aa9c; }
+#game-choices { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px; }
+.immersive #game-hall { grid-template-rows: 0 minmax(0, 1fr); }
+.immersive .hall-toolbar { display: none; }
+.immersive .game-viewport { padding-top: env(safe-area-inset-top, 0px); }
+.reveal-toolbar { position: fixed; right: max(5px, env(safe-area-inset-right, 0px)); top: 50%; transform: translateY(-50%); z-index: 6; width: 30px; height: 48px; border-radius: 12px 0 0 12px; border: 1px solid #c6e1cd66; background: #0a1813b8; color: #d1edda; font-size: 24px; line-height: 1; backdrop-filter: blur(12px); touch-action: manipulation; }
+.hall-toast { position: fixed; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 48px); padding: 9px 15px; border-radius: 7px; background: #0b1813ed; border: 1px solid #506658; color: #d1e9d8; font-size: 11px; z-index: 8; pointer-events: none; text-align: center; }
+.play-noscript { position: fixed; inset: 10% 18px auto; z-index: 10; padding: 30px; background: #14231c; text-align: center; }
+.play-noscript a { color: #afeac1; text-decoration: underline; }
+@media (max-width: 600px) {
+  .hall-toolbar { gap: 10px; padding-right: max(9px, env(safe-area-inset-right, 0px)); padding-left: max(9px, env(safe-area-inset-left, 0px)); }
+  .hall-toolbar h1 { font-size: 12px; }
+  .hall-actions { gap: 5px; }
+  .hall-actions button { font-size: 10px; padding: 6px 8px; }
+  .hall-back { font-size: 11px; }
+  .launch-card { padding: 24px 18px; }
+  .launch-card h2 { font-size: 28px; }
+}
+@media (max-height: 500px) {
+  .launch-panel { padding: 10px 30px; }
+  .launch-card { max-width: 640px; padding: 15px 24px; }
+  .launch-card h2 { font-size: 25px; margin: 8px 0; }
+  #load-status { min-height: 0; font-size: 12px; }
+  .launch-actions { margin: 12px 0; }
+  .launch-note { margin-top: 10px; font-size: 10px; }
+  .launch-return, .direct-game { margin-top: 10px; font-size: 10px; }
+}

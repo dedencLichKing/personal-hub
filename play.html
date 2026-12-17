@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101413">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="游戏小窝">
+  <meta name="robots" content="noindex">
+  <title>厅内游玩 · 游戏小窝</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/play.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/play.js" defer></script>
+</head>
+<body class="play-page">
+  <main id="game-hall" aria-label="游戏小窝游玩空间">
+    <header id="hall-toolbar" class="hall-toolbar" aria-label="游戏厅工具栏">
+      <a id="return-link" href="./#new-games" class="hall-back">← <span>游戏厅</span></a>
+      <h1 id="game-name">厅内游玩</h1>
+      <div class="hall-actions">
+        <button type="button" data-install aria-label="查看添加游戏厅到主屏幕的方法">主屏幕</button>
+        <button type="button" id="fullscreen-button" hidden>全屏</button>
+        <button type="button" id="hide-toolbar" aria-label="收起游戏厅工具栏">收起 ↑</button>
+      </div>
+    </header>
+    <section class="game-viewport" aria-label="游戏画面">
+      <iframe id="game-frame" title="游戏画面" allow="autoplay; fullscreen; gamepad" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe>
+      <div id="launch-panel" class="launch-panel">
+        <div class="launch-card">
+          <p class="eyebrow mint">YOUR LITTLE WORLD OF PLAY</p>
+          <h2 id="launch-title">准备你的游戏世界</h2>
+          <p id="load-status" role="status" aria-live="polite">正在准备游戏…</p>
+          <div class="launch-actions">
+            <button class="button button-primary" type="button" id="enter-game" disabled>正在加载…</button>
+            <button class="button button-outline" type="button" id="retry-game" hidden>重新加载</button>
+          </div>
+          <div id="game-choices" hidden><a class="button button-primary" href="play.html?game=rivaltide">港湾杯</a><a class="button button-outline" href="play.html?game=tidebound">澜息</a></div>
+          <p class="launch-note" id="launch-note">进入后会收起工具栏，点击右侧「⋮」可重新展开。手机横屏体验更好。</p>
+          <a id="direct-game" class="text-link direct-game" href="./" hidden>无法在厅内游玩？直接打开游戏 ↗</a>
+          <a class="text-link launch-return" href="./#new-games">← 返回游戏厅</a>
+        </div>
+      </div>
+    </section>
+    <button type="button" class="reveal-toolbar" id="show-toolbar" aria-label="展开游戏厅工具栏" aria-controls="hall-toolbar" aria-expanded="false" hidden>⋮</button>
+    <p class="hall-toast" id="hall-message" role="status" aria-live="polite" hidden></p>
+  </main>
+  <dialog id="leave-dialog" class="app-dialog" aria-labelledby="leave-title">
+    <h2 id="leave-title">返回游戏厅？</h2>
+    <p>请先在游戏内保存进度。返回会关闭当前游戏画面，未保存的对局可能丢失。</p>
+    <div class="dialog-actions"><button class="button button-outline" type="button" id="keep-playing" autofocus>继续游玩</button><a class="button button-primary" id="confirm-return" href="./#new-games">返回游戏厅</a></div>
+  </dialog>
+  <noscript><p class="play-noscript">厅内游玩需要启用 JavaScript。也可直接进入 <a href="https://dedenclichking.github.io/RivalTide-pages/">港湾杯</a> 或 <a href="https://dedenclichking.github.io/Tidebound-pages/">澜息</a>。</p></noscript>
+</body>
+</html>
