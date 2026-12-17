@@ -1,112 +1,86 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>dedenc-Lab · Code Playground</title>
-    <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101413">
+  <meta name="description" content="洛北有雨的独立游戏小窝。启程澜息的像素冒险，奔赴港湾杯的绿茵赛场。浏览宣传片，发现你的下一场游戏。">
+  <meta property="og:title" content="洛北有雨 · 游戏小窝">
+  <meta property="og:description" content="一封未寄出的信，一场全力以赴的比赛。两个新世界，等你来玩。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dedenclichking.github.io/personal-hub/">
+  <meta property="og:image" content="https://dedenclichking.github.io/personal-hub/assets/video/website-tour-poster.jpg">
+  <link rel="canonical" href="https://dedenclichking.github.io/personal-hub/">
+  <title>洛北有雨 · 游戏小窝</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/home.js" defer></script>
 </head>
-
 <body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M7 6h10c2 0 3 2 3.5 4l1 7c.4 3-2.5 4-4 2l-2-3h-7l-2 3c-1.5 2-4.4 1-4-2l1-7C4 8 5 6 7 6Z"/><path d="M6 11h5m-2.5-2.5v5m7.5-2.5h.01m2 2h.01"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L10 14M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4h-5L8 11l4-3Zm0-5v5m-8.5 2 4.5 1m-1.5 8 3-4m8 4-3-4m6-5-4.5 1"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header"><div class="header-inner wrap">
+    <a class="brand" href="#home" aria-label="洛北有雨 游戏小窝首页"><span class="brand-mark"><svg class="icon"><use href="#i-game"/></svg></span><span>洛北有雨<span class="brand-sub">的小小游戏宇宙</span></span></a>
+    <nav class="main-nav" aria-label="主导航"><a class="nav-active" href="#home">发现</a><a href="#new-games">新品游戏<span class="nav-count">02</span></a><a href="#classics">经典收藏</a><a href="#about">关于小窝</a></nav>
+    <a class="header-link" href="https://github.com/dedencLichKing/personal-hub" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon"><use href="#i-external"/></svg></a>
+  </div></header>
+  <main id="main" class="wrap">
+    <section id="home" class="discovery" aria-labelledby="discovery-title">
+      <div class="intro-row"><div><p class="eyebrow"><span class="live-dot"></span> A LITTLE WORLD OF PLAY</p><h1 id="discovery-title">把灵感，玩成一个世界<span class="mint">。</span></h1><p class="intro-copy">欢迎来到我的游戏小窝。挑一个喜欢的世界，今天就从这里出发。</p></div><div class="intro-note"><svg class="icon"><use href="#i-star"/></svg><span>独立创作<br>为好玩而生</span></div></div>
+      <div class="section-heading compact"><h2><span class="heading-mark"></span>本期主推<span class="label-en">IN THE SPOTLIGHT</span></h2><span class="small-note">两个新世界，等你入场</span></div>
+      <div class="spotlight" role="region" aria-roledescription="轮播" aria-label="新品游戏推荐">
+        <article class="feature-slide" data-slide="0" aria-label="第 1 项，共 2 项：港湾杯">
+          <div class="feature-visual"><img class="feature-art" src="assets/images/ChatGPT 图像 2026年12月16日 23_36_36.jpg" alt="港湾杯封面：雨夜球场中，身着蓝色与金色球衣的球员全力争球" width="1920" height="1080" fetchpriority="high"><span class="art-badge gold"><span class="live-dot"></span> NEW RELEASE</span><button class="art-play" type="button" data-video="rivaltide"><span class="play-orb"><svg class="icon"><use href="#i-play"/></svg></span><span>观看宣传片<small>00:54 · 让热爱，上场</small></span></button></div>
+          <div class="feature-info rival-theme"><p class="eyebrow gold-text">每一次触球，都值得全力以赴</p><h3>港湾杯<span class="game-en">RIVAL TIDE</span></h3><p class="feature-description">选好你的主队，排出心仪的首发。从一脚妙传到一记绝杀，在海港球场踢出属于你的比赛。</p><div class="tags"><span>足球竞技</span><span>11 对 11</span><span>阵容策略</span></div><div class="feature-stills"><button type="button" data-gallery="rivaltide" data-frame="1" aria-label="查看港湾杯比赛实机截图"><img src="assets/images/screenshots/rivaltide-match.jpg" alt="绿茵场上的传球配合" width="960" height="540"></button><button type="button" data-gallery="rivaltide" data-frame="2" aria-label="查看港湾杯球队阵容截图"><img src="assets/images/screenshots/rivaltide-lineup.jpg" alt="球队阵容与球员能力" width="960" height="540"></button></div><div class="feature-bottom"><span class="availability"><span class="live-dot"></span>全新足球作品</span><span class="device-note">键盘 / 触控 / 手柄</span></div><a class="button button-primary full-width" href="https://dedenclichking.github.io/RivalTide-pages/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-ball"/></svg>即刻开球<svg class="icon end-icon"><use href="#i-external"/></svg></a><button class="text-link feature-details" type="button" data-video="rivaltide">先看精彩时刻 <span>↗</span></button></div>
+        </article>
+        <article class="feature-slide" data-slide="1" aria-label="第 2 项，共 2 项：澜息" hidden>
+          <div class="feature-visual"><img class="feature-art" src="assets/images/宣传片封面.jpg" alt="澜息封面：披着红围巾的猫咪信使望向背负灯塔的星空巨鲸" width="1920" height="1080"><span class="art-badge"><span class="live-dot"></span> NEW RELEASE</span><button class="art-play" type="button" data-video="tidebound"><span class="play-orb"><svg class="icon"><use href="#i-play"/></svg></span><span>观看宣传片<small>00:58 · 游戏实机与故事</small></span></button></div>
+          <div class="feature-info"><p class="eyebrow mint">一封信，一段回家的航程</p><h3>澜息<span class="game-en">TIDEBOUND</span></h3><p class="feature-description">做一只披着红围巾的猫咪信使，穿过潮汐与沉没的水城，把未寄出的思念送往远方。</p><div class="tags"><span>像素冒险</span><span>动作肉鸽</span><span>故事驱动</span></div><div class="feature-stills"><button type="button" data-gallery="tidebound" data-frame="1" aria-label="查看澜息水城实机截图"><img src="assets/images/screenshots/tidebound-world.jpg" alt="沉没水城" width="960" height="540"></button><button type="button" data-gallery="tidebound" data-frame="2" aria-label="查看澜息首领战实机截图"><img src="assets/images/screenshots/tidebound-boss.jpg" alt="铁锚猫王首领战" width="960" height="540"></button></div><div class="feature-bottom"><span class="availability"><span class="live-dot"></span>免费网页试玩</span><span class="device-note">电脑 / 手机横屏</span></div><a class="button button-primary full-width" href="https://dedenclichking.github.io/Tidebound-pages/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-game"/></svg>即刻启程<svg class="icon end-icon"><use href="#i-external"/></svg></a><a class="text-link feature-details" href="#tidebound">探索游戏详情 <span>↗</span></a></div>
+        </article>
+      </div>
+      <div class="carousel-bar"><div class="carousel-tabs" role="group" aria-label="选择推荐游戏"><button class="carousel-tab is-active" type="button" data-select-slide="0" aria-pressed="true"><span class="tab-number">01</span><svg class="icon"><use href="#i-ball"/></svg><span>港湾杯<small>属于你的绿茵主场</small></span><span class="tab-new">新品</span></button><button class="carousel-tab" type="button" data-select-slide="1" aria-pressed="false"><span class="tab-number">02</span><svg class="icon"><use href="#i-mail"/></svg><span>澜息<small>寄往远方的像素冒险</small></span><span class="tab-new">新品</span></button></div><div class="carousel-controls"><span class="slide-count" aria-live="polite"><b id="slide-current">01</b> / 02</span><button class="icon-button" id="carousel-pause" type="button" aria-label="暂停自动轮播" aria-pressed="false"><svg class="icon"><use href="#i-pause"/></svg></button><button class="icon-button" id="carousel-prev" type="button" aria-label="上一个游戏"><svg class="icon"><use href="#i-left"/></svg></button><button class="icon-button" id="carousel-next" type="button" aria-label="下一个游戏"><svg class="icon"><use href="#i-right"/></svg></button></div></div>
+    </section>
 
-<div class="bg"></div>
+    <section class="reel-banner" aria-labelledby="reel-title"><div class="reel-art" aria-hidden="true"><img src="assets/images/宣传片封面.jpg" alt="" loading="lazy"><img src="assets/images/ChatGPT 图像 2026年12月16日 23_36_36.jpg" alt="" loading="lazy"><span class="reel-art-play"><svg class="icon"><use href="#i-play"/></svg></span></div><div class="reel-copy"><p class="eyebrow mint">THE DOUBLE FEATURE</p><h2 id="reel-title">两种热爱，同一次启程。</h2><p>从星海里的信使，到聚光灯下的球场。89 秒，认识这次的新世界。</p></div><button class="button button-outline" type="button" data-video="double"><svg class="icon"><use href="#i-play"/></svg>播放双游合辑<span class="button-time">01:29</span></button></section>
 
-<header class="nav">
-    <div class="logo">dedenc<span>Lab</span></div>
+    <section id="new-games" class="new-games" aria-labelledby="new-title">
+      <div class="section-heading"><div><p class="eyebrow">MADE WITH A LITTLE OBSESSION</p><h2 id="new-title">新作，认真介绍一下<span class="mint">。</span></h2></div><span class="small-note">独立制作 · 各有各的好玩</span></div>
+      <article id="rivaltide" class="game-detail rival-theme">
+        <div class="detail-media"><div class="gallery-stage"><button class="gallery-main" type="button" data-gallery="rivaltide" data-frame="0" aria-label="放大查看港湾杯封面"><img id="rivaltide-image" src="assets/images/ChatGPT 图像 2026年12月16日 23_36_36.jpg" alt="港湾杯：蓝金对决的雨夜足球赛场" width="1920" height="1080" loading="lazy"></button><span class="gallery-label">RIVAL TIDE / YOUR HOME GROUND</span></div><div class="media-thumbnails" role="group" aria-label="港湾杯媒体画廊"><button class="media-thumb is-active" type="button" data-preview="rivaltide" data-frame="0" aria-pressed="true"><img src="assets/images/ChatGPT 图像 2026年12月16日 23_36_36.jpg" alt="" loading="lazy"><span>游戏封面</span></button><button class="media-thumb" type="button" data-preview="rivaltide" data-frame="1" aria-pressed="false"><img src="assets/images/screenshots/rivaltide-match.jpg" alt="" loading="lazy"><span>绿茵实战</span></button><button class="media-thumb" type="button" data-preview="rivaltide" data-frame="2" aria-pressed="false"><img src="assets/images/screenshots/rivaltide-lineup.jpg" alt="" loading="lazy"><span>球队阵容</span></button><button class="media-thumb video-thumb" type="button" data-video="rivaltide"><svg class="icon"><use href="#i-play"/></svg><span>宣传片 · 00:54</span></button></div><div class="media-footnote"><span class="live-dot"></span>让热爱上场，让每一脚都有回响。<span>↗ 点击画面放大</span></div></div>
+        <div class="detail-copy"><div class="detail-kicker"><span class="game-index">01 / NEW WORLD</span><span class="pill">全新足球作品</span></div><h3>港湾杯<span class="detail-en">RIVAL TIDE</span></h3><p class="detail-tagline">你的主队，你的主场，你的高光时刻。</p><p class="detail-description">把对足球的热爱，变成一场随时可以开始的比赛。从 36 支俱乐部中选择主队，调整阵型与首发，在 11 对 11 的海港球场上组织进攻。传球、突破、蓄力射门，然后把精彩进球再看一遍。</p><ul class="feature-list"><li><span>01</span><div><strong>36 支俱乐部，排出你的理想首发</strong><p>中文球员名单、四套阵型，首发与替补由你安排。</p></div></li><li><span>02</span><div><strong>从漂亮配合，到一脚决定胜负</strong><p>短传、直塞、挑射与冲刺突破，在攻防之间找到自己的节奏。</p></div></li><li><span>03</span><div><strong>好球，值得多看一遍</strong><p>慢放、多机位与可拖动的即时回放，重温每个进球瞬间。</p></div></li></ul><div class="detail-actions"><a class="button button-primary" href="https://dedenclichking.github.io/RivalTide-pages/" target="_blank" rel="noopener noreferrer">上场，踢一场比赛<svg class="icon"><use href="#i-arrow"/></svg></a><button class="text-link" type="button" data-video="rivaltide"><svg class="icon"><use href="#i-play"/></svg>观看宣传片</button></div><p class="platform-note">单人对战电脑 <span>·</span> 键盘 / 触控 / 标准手柄</p></div>
+      </article>
 
-    <nav class="menu">
-        <a href="#home">主页</a>
-        <a href="#games">小游戏</a>
-        <a href="#about">关于我</a>
-    </nav>
-</header>
+      <article id="tidebound" class="game-detail tide-theme">
+        <div class="detail-media"><div class="gallery-stage"><button class="gallery-main" type="button" data-gallery="tidebound" data-frame="0" aria-label="放大查看澜息封面"><img id="tidebound-image" src="assets/images/宣传片封面.jpg" alt="澜息：星空下的猫咪信使与巨鲸" width="1920" height="1080" loading="lazy"></button><span class="gallery-label">TIDEBOUND / THE WORLD</span></div><div class="media-thumbnails" role="group" aria-label="澜息媒体画廊"><button class="media-thumb is-active" type="button" data-preview="tidebound" data-frame="0" aria-pressed="true"><img src="assets/images/宣传片封面.jpg" alt="" loading="lazy"><span>游戏封面</span></button><button class="media-thumb" type="button" data-preview="tidebound" data-frame="1" aria-pressed="false"><img src="assets/images/screenshots/tidebound-world.jpg" alt="" loading="lazy"><span>水城探索</span></button><button class="media-thumb" type="button" data-preview="tidebound" data-frame="2" aria-pressed="false"><img src="assets/images/screenshots/tidebound-boss.jpg" alt="" loading="lazy"><span>首领挑战</span></button><button class="media-thumb video-thumb" type="button" data-video="tidebound"><svg class="icon"><use href="#i-play"/></svg><span>宣传片 · 00:58</span></button></div><div class="media-footnote"><span class="live-dot"></span>一个关于潮汐、思念与归途的像素世界。<span>↗ 点击画面放大</span></div></div>
+        <div class="detail-copy"><div class="detail-kicker"><span class="game-index">02 / NEW WORLD</span><span class="pill">现已开放试玩</span></div><h3>澜息<span class="detail-en">TIDEBOUND</span></h3><p class="detail-tagline">一封没有地址的信，一条回家的路。</p><p class="detail-description">跟随猫咪信使阿汐，踏上穿越海港与水城的旅程。在像素描绘的潮汐世界里跳跃、冲刺、战斗，收集邮票，为每一段航程搭配不同的能力。沿途的灯与信，正悄悄指向故事的另一端。</p><ul class="feature-list"><li><span>01</span><div><strong>三章十五关，沿着潮汐去冒险</strong><p>从明亮的港湾到沉没的水城，在探索与首领战之间前行。</p></div></li><li><span>02</span><div><strong>邮票构筑，让每次出发都有新意</strong><p>搭配电光、潮涌与星芒等邮票能力，尝试不同的战斗节奏。</p></div></li><li><span>03</span><div><strong>写给远方，也写给自己的故事</strong><p>寻找藏在旅途中的信件，慢慢拼出阿汐的归途。</p></div></li></ul><div class="detail-actions"><a class="button button-primary" href="https://dedenclichking.github.io/Tidebound-pages/" target="_blank" rel="noopener noreferrer">出发，去送一封信<svg class="icon"><use href="#i-arrow"/></svg></a><button class="text-link" type="button" data-video="tidebound"><svg class="icon"><use href="#i-play"/></svg>观看宣传片</button></div><p class="platform-note">浏览器免费试玩 <span>·</span> 电脑键盘 / 手机横屏触控</p></div>
+      </article>
+    </section>
 
-<section class="hero" id="home">
-    <h1 class="title">
-        欢迎来到 <span>洛北有雨的游戏厅</span>
-    </h1>
-    <p class="subtitle">
-        这里是属于我的代码实验室，存放着灵感、创意与游戏。
-        <br>
-        探索下面的内容，马上开始启程。
-    </p>
+    <section id="classics" class="classics" aria-labelledby="classics-title"><div class="section-heading"><div><p class="eyebrow">THE EARLY CHAPTERS</p><h2 id="classics-title">也留了一些，最初的快乐。</h2></div><span class="small-note">早期实验 · 随便玩玩</span></div><div class="classics-grid">
+      <a class="classic-card" href="games/archero_like/index.html"><div class="classic-art art-sword" aria-hidden="true"><span>剑</span><i></i><small>THE CULTIVATOR</small></div><div class="classic-copy"><span class="classic-type">国风 · ROGUELIKE</span><h3>问道：凡人修仙<svg class="icon"><use href="#i-arrow"/></svg></h3><p>从凡人出发，在飞剑与弹幕中逆天改命。</p></div></a>
+      <a class="classic-card" href="games/magic_tower/index.html"><div class="classic-art art-tower" aria-hidden="true"><span>塔</span><i></i><small>THE MAGIC TOWER</small></div><div class="classic-copy"><span class="classic-type">策略 · 地牢探索</span><h3>魔塔：50 层试炼<svg class="icon"><use href="#i-arrow"/></svg></h3><p>算好每次战斗，在钥匙与宝石间做出选择。</p></div></a>
+      <a class="classic-card" href="games/magic_tower_custom/index.html"><div class="classic-art art-oath" aria-hidden="true"><span>誓</span><i></i><small>THE ANCIENT OATH</small></div><div class="classic-copy"><span class="classic-type">复古 · 数值闯关</span><h3>魔塔：古老的誓约<svg class="icon"><use href="#i-arrow"/></svg></h3><p>走进十层地牢，赴一场勇者的古老约定。</p></div></a>
+      <a class="classic-card" href="games/poker_card/index.html"><div class="classic-art art-card" aria-hidden="true"><span>♠</span><i></i><small>THE GENERALS</small></div><div class="classic-copy"><span class="classic-type">历史 · 卡牌图鉴</span><h3>党国将领风云录<svg class="icon"><use href="#i-arrow"/></svg></h3><p>翻开人物卡牌，看看历史里的天梯风云。</p></div></a>
+      <a class="classic-card" href="games/fight_fight/index.html"><div class="classic-art art-fight" aria-hidden="true"><span>战</span><i></i><small>THE LONE RESCUE</small></div><div class="classic-copy"><span class="classic-type">动作 · 横版射击</span><h3>孤身救美：决战缅北<svg class="icon"><use href="#i-arrow"/></svg></h3><p>闯过丛林与敌营，找回经典街机的手感。</p></div></a>
+    </div></section>
 
-    <div class="enter-btn">
-        <a href="#games">开始探索</a>
-    </div>
-</section>
-
-
-<section class="games-section" id="games">
-    <h2 class="section-title">🎮 小游戏合集</h2>
-    <p class="section-desc">每一个都是我用心打造的小世界。</p>
-
-    <div class="games-grid">
-
-        <a class="game-card" href="./games/archero_like/index.html">
-            <div class="card-content">
-                <h3>问道：凡人修仙</h3>
-                <p>点击进入体验</p>
-            </div>
-        </a>
-
-        <a class="game-card" href="./games/magic_tower/index.html">
-            <div class="card-content">
-                <h3>魔塔：50层版本</h3>
-                <p>古老的原汁原味</p>
-            </div>
-        </a>
-
-        <a class="game-card" href="./games/3">
-            <div class="card-content">
-                <h3>魔塔：古老的誓约</h3>
-                <p>暂时未开放</p>
-            </div>
-        </a>
-
-        <a class="game-card" href="./games/poker_card/index.html">
-            <div class="card-content">
-                <h3>党国将领卡牌图鉴</h3>
-                <p>天梯对比图鉴</p>
-            </div>
-        </a>
-
-        <a class="game-card" href="./games/fight_fight/index.html">
-            <div class="card-content">
-                <h3>孤身救美：决战缅北</h3>
-                <p>横版射击闯关</p>
-            </div>
-        </a>
-
-        <a class="game-card" href="https://dedenclichking.github.io/Tidebound-pages/">
-            <div class="card-content">
-                <h3>澜息 · TIDEBOUND</h3>
-                <p>横版像素动作 · 试玩版</p>
-            </div>
-        </a>
-
-    </div>
-</section>
-
-
-<section class="about-section" id="about">
-    <h2 class="section-title">👨🏻‍💻 关于我</h2>
-    <div class="about-box">
-        <p>
-            我是一名热爱开发、设计和创造的创作者。
-            喜欢做一些有趣的网页小游戏、应用工具和视觉实验。
-            <br><br>
-            技术栈包括 Swift、Kotlin、网页开发、Flutter 以及一些偏创意的可视化尝试。
-            <br><br>
-            欢迎探索我的世界。
-        </p>
-    </div>
-</section>
-
-
-<footer class="footer">
-    © 2025 dedenc-Lab · Code Playground
-</footer>
-
+    <section id="about" class="about" aria-labelledby="about-title"><div class="about-symbol" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg><span>CREATE.<br>PLAY.<br>REPEAT.</span></div><div class="about-copy"><p class="eyebrow mint">A NOTE FROM THE CREATOR</p><h2 id="about-title">你好，我是洛北有雨。</h2><p>平时写代码，偶尔造世界。这里收藏着我关于游戏的好奇心：有像素里的远方，也有绿茵场上的热血，还有那些从一个小念头开始的实验。</p><p>小窝会慢慢长大。希望你在这里，找到一会儿简单的快乐。</p></div><a class="text-link about-link" href="https://github.com/dedencLichKing" target="_blank" rel="noopener noreferrer">来 GitHub 逛逛<svg class="icon"><use href="#i-external"/></svg></a></section>
+  </main>
+  <footer class="site-footer wrap"><a class="footer-brand" href="#home"><svg class="icon"><use href="#i-game"/></svg>洛北有雨 · 游戏小窝</a><span>用代码记录灵感，用游戏分享快乐。</span><span>© <span id="year">2026</span> dedenc Lab<span class="footer-dot">●</span>MADE FOR PLAY</span></footer>
+  <dialog id="media-dialog" class="media-dialog" aria-labelledby="media-title"><div class="dialog-header"><div><p class="eyebrow" id="media-kicker">NOW PLAYING</p><h2 id="media-title">游戏宣传片</h2></div><button class="icon-button dialog-close" type="button" data-close-dialog aria-label="关闭媒体窗口"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="video-panel"><video id="trailer-player" controls playsinline preload="none" aria-label="游戏宣传片播放器"></video><p id="video-error" class="video-error" role="status" hidden>暂时无法播放此视频，请使用下方下载链接在本地观看。</p><div class="video-playlist" role="group" aria-label="选择宣传片"><button type="button" data-video="double">双游合辑 <span>01:29</span></button><button type="button" data-video="tidebound">澜息 <span>00:58</span></button><button type="button" data-video="rivaltide">港湾杯 <span>00:54</span></button></div><div class="dialog-caption"><span id="video-description"></span><a id="video-download" class="text-link" href="assets/video/double-feature.mp4" download>下载宣传片 ↓</a></div></div><div id="gallery-panel" hidden><img id="gallery-image" src="assets/images/宣传片封面.jpg" alt="游戏画面大图"><div class="gallery-navigation"><button class="icon-button" id="gallery-prev" type="button" aria-label="上一张图片"><svg class="icon"><use href="#i-left"/></svg></button><span id="gallery-counter" aria-live="polite">1 / 3</span><button class="icon-button" id="gallery-next" type="button" aria-label="下一张图片"><svg class="icon"><use href="#i-right"/></svg></button></div></div></dialog>
+  <noscript><p class="noscript-note">启用 JavaScript 可以切换推荐、浏览大图和播放宣传片。也可以直接观看 <a href="assets/video/tidebound-trailer.mp4">澜息宣传片</a>、<a href="assets/video/rivaltide-trailer.mp4">港湾杯宣传片</a> 或 <a href="assets/video/double-feature.mp4">双游合辑</a>；游戏入口不受影响。</p></noscript>
 </body>
 </html>

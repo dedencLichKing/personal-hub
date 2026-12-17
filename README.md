@@ -1,3 +1,43 @@
+# 洛北有雨 · 游戏小窝
+
+个人游戏入口与作品展示站。首页以 **《澜息》** 与 **《港湾杯》** 为主推，包含双游戏轮播、截图画廊、独立宣传片与双游合辑，下方保留早期小游戏入口。
+
+## 首页预览
+
+纯 HTML / CSS / JavaScript，无安装或构建步骤。在仓库根目录运行：
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+打开 [本机预览](http://127.0.0.1:8000/)，也可以直接打开 `index.html`。相对资源路径适用于 GitHub Pages 的 `/personal-hub/` 子目录。
+
+## 新品与首页维护
+
+| 游戏 | 定位 | 发布方式 |
+| --- | --- | --- |
+| 澜息 · TIDEBOUND | 猫咪信使的横版像素动作冒险，邮票构筑与故事探索 | 私有源码 + [公开运行产物](https://github.com/dedencLichKing/Tidebound-pages)，[在线试玩](https://dedenclichking.github.io/Tidebound-pages/) |
+| 港湾杯 · RIVAL TIDE | 36 支俱乐部、11 对 11 足球与阵容策略 | 私有源码 + [公开运行产物](https://github.com/dedencLichKing/RivalTide-pages)，[在线试玩](https://dedenclichking.github.io/RivalTide-pages/) |
+
+- `index.html`：导航、推荐轮播、双游合辑、新作详情、经典收藏、关于小窝。
+- `css/style.css`：深色橱窗样式、薄荷绿与金色主题、手机和桌面布局。
+- `js/home.js`：轮播与暂停、键盘和触控切换、截图预览、原生弹窗及视频播放列表。
+- `assets/images/`：提供的封面和从宣传片提取的实机截图。
+- `assets/video/`：两个独立宣传片，以及 89.2 秒的 `double-feature.mp4` 合辑。
+- `scripts/build-media.py`：使用 FFmpeg 生成截图、适合网页的独立片与合辑；优先使用原始片，缺少时可以从已有独立导出重建。
+
+轮播每 9 秒切换，鼠标悬停、键盘聚焦、页面隐藏或打开媒体窗口时暂停；支持系统减少动态效果偏好。视频仅在点击播放后加载，关闭弹窗即停止播放。大图支持左右方向键和 Esc 关闭。
+
+视频均为 1080p / 30 fps 的 H.264 + AAC MP4，启用 faststart。两个完整原片不改写，若保留在本地则由 `.gitignore` 排除，避免在公开站点重复上传大文件。具体剪辑安排见 [视频说明](assets/video/README.md)。
+
+发布前运行 `node scripts/privacy-check.cjs .`，检查文件名、文本和媒体元数据中的受限身份、邮箱、凭据与本地环境信息。加上 `--history` 可额外审查现有 Git 历史。检查工具只报告位置和类别，不输出匹配到的身份或敏感值。提交使用本仓库 GitHub 所有者的 noreply 邮箱，不使用机器全局 Git 身份。
+
+本站使用现有 GitHub Pages 配置，从 `main` 分支的根目录发布。推送前确认媒体文件齐全，再等待 Pages 构建成功并复查线上首页。两个主推游戏使用各自公开产物站的 HTTPS 地址，不向入口站复制私有游戏源码。
+
+以下保留早期项目说明与开发记录。
+
+---
+
 ## 🧪 personal-hub · 代码游乐场
 
 这是一个属于 **洛北有雨** 的个人代码实验仓库，用来：
