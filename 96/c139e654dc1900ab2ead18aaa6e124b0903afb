@@ -1,0 +1,46 @@
+js/app.js
+  s_4dc6fe8909edf1::t_aec0f2708d18c9 1-54
+README.md
+  s_4dc6fe8909edf1::t_d390afbe5b72eb 49-50
+  s_4dc6fe8909edf1::t_cae94467ff1c30 37-48
+sw.js
+  s_4dc6fe8909edf1::t_aec0f2708d18c9 1-9,13-30,32-33,35-36,38-42
+  s_4dc6fe8909edf1::t_b94c4c32639d8f 10-12
+  s_4dc6fe8909edf1::t_14526721de9d65 31,34,37
+manifest.webmanifest
+  s_4dc6fe8909edf1::t_aec0f2708d18c9 1-20
+css/play.css
+  s_4dc6fe8909edf1::t_5123ad10ad1b6d 1-8,10-46
+  s_4dc6fe8909edf1::t_c2123f3ddca479 9
+css/app.css
+  s_4dc6fe8909edf1::t_aec0f2708d18c9 1-48
+js/play.js
+  s_4dc6fe8909edf1::t_5123ad10ad1b6d 1-159
+tests/live-games.cjs
+  s_4dc6fe8909edf1::t_0dd4a465689804 1-35
+index.html
+  s_4dc6fe8909edf1::t_aec0f2708d18c9 5,7-10,20-21,23-24,51
+  s_4dc6fe8909edf1::t_0dd4a465689804 56,60
+  s_4dc6fe8909edf1::t_06a5c4c091152a 72,77
+play.html
+  s_4dc6fe8909edf1::t_5123ad10ad1b6d 1-23,25-61
+  s_4dc6fe8909edf1::t_4c59e1621f0ff7 24
+tests/immersive.cjs
+  s_4dc6fe8909edf1::t_1bf04fd31a3257 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96c139e654dc1900ab2ead18aaa6e124b0903afb",
+  "prompts": {},
+  "sessions": {
+    "s_4dc6fe8909edf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f82-e33a-7d60-82f3-3d7de6764f06",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "dedencLichKing <28124734+dedencLichKing@users.noreply.github.com>"
+    }
+  }
+}
