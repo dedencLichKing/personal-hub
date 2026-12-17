@@ -1,0 +1,19 @@
+tests/live-games.cjs
+  s_4dc6fe8909edf1::t_8da9bf06b0ba54 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ed1f6317e63ddb2494111d291a952acdb70db0c",
+  "prompts": {},
+  "sessions": {
+    "s_4dc6fe8909edf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f82-e33a-7d60-82f3-3d7de6764f06",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "dedencLichKing <28124734+dedencLichKing@users.noreply.github.com>"
+    }
+  }
+}
