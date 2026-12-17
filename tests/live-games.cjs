@@ -24,7 +24,7 @@ const root=process.cwd();const base=process.env.HUB_BASE_URL || 'https://dedencl
  await p.locator('#show-toolbar').click();await p.locator('#return-link').click();await p.locator('#confirm-return').click();
  await p.waitForURL(url=>url.pathname===new URL(base).pathname);await p.locator('[data-select-slide="1"]').click();await p.locator('[data-slide="1"] .button-primary').click();
  await p.locator('#enter-game:enabled').waitFor({timeout:45000});await p.locator('#enter-game').click();
- const t=p.frameLocator('#game-frame');await t.getByRole('button',{name:'开始航行',exact:true}).waitFor();await p.waitForTimeout(1800);await t.getByRole('button',{name:'开始航行',exact:true}).click();await p.waitForTimeout(500);
+ const t=p.frameLocator('#game-frame');await t.getByRole('button',{name:'开始航行',exact:true}).waitFor();await p.waitForTimeout(1800);await t.getByRole('button',{name:'开始航行',exact:true}).click();await t.getByRole('button',{name:/^(跳过序章|继续)$/}).waitFor({timeout:20000});
  const skip=t.getByRole('button',{name:'跳过序章',exact:true});const next=t.getByRole('button',{name:'继续',exact:true});
  if(await skip.isVisible())await skip.click();else if(await next.isVisible())await next.click();
  await t.locator('[data-do="say0"]').click();await t.getByRole('button',{name:'沿海岸出发',exact:true}).click();await t.locator('button.card[data-do]').first().click();await p.waitForTimeout(1000);
