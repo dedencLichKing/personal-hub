@@ -1,0 +1,54 @@
+.gitignore
+  s_4dc6fe8909edf1::t_8057e1cdc1da9e 1-4
+scripts/build-media.py
+  s_4dc6fe8909edf1::t_8057e1cdc1da9e 1-19,24-27,30-33,37-59
+  s_4dc6fe8909edf1::t_b1031914d39002 20-23,28-29,34-36
+README.md
+  s_4dc6fe8909edf1::t_faf2e728e65408 20
+  s_4dc6fe8909edf1::t_ab0465b37be586 1-19,21-32,37-40
+  s_4dc6fe8909edf1::t_736415e9bb8e9d 33-36
+assets/video/README.md
+  s_4dc6fe8909edf1::t_ab0465b37be586 1-2,13-31
+  s_4dc6fe8909edf1::t_bee4a67bea9afd 3-4,6,8-12
+  s_4dc6fe8909edf1::t_08b74a9cc11b0d 7
+  s_4dc6fe8909edf1::t_e8e49aad533f66 5
+scripts/record-tour.cjs
+  s_4dc6fe8909edf1::t_fec15192810ca1 132
+  s_4dc6fe8909edf1::t_19d2481ff9e666 1-131,133-138,140-174
+  s_4dc6fe8909edf1::t_7d5d81fb674371 139
+scripts/render-tour.py
+  s_4dc6fe8909edf1::t_a0eb8d22795841 34
+  s_4dc6fe8909edf1::t_0928278c8abd07 1-13,19-29,31-33,35-38
+  s_4dc6fe8909edf1::t_08b74a9cc11b0d 14-17,30
+  s_4dc6fe8909edf1::t_bee4a67bea9afd 18
+scripts/privacy-check.cjs
+  s_4dc6fe8909edf1::t_e29b697e7ee6f7 1-104
+css/style.css
+  s_4dc6fe8909edf1::t_e805f7d5e502f2 2-23,27-1437,1440-1444,1447-1458,1461-1463,1466-1471,1474-1476,1479-1482,1485-1487,1490-1495,1498-1501,1504-1515,1518-1521,1524-1526,1529-1535,1538-1541,1544-1547,1550-1555,1558-1565,1568-1572,1575-1576,1579-1585,1588-1603,1606-1696,1699-1830,1833-2312,2315-2353,2356-2363
+  s_4dc6fe8909edf1::t_1709cd0291de55 1
+index.html
+  s_4dc6fe8909edf1::t_bccae8442958bd 2,4-9,14-17,20-44,48,52-53,55-62,69-84
+  s_4dc6fe8909edf1::t_736415e9bb8e9d 10-13
+  s_4dc6fe8909edf1::t_faf2e728e65408 45-47,49-51,54,63-68
+js/home.js
+  s_4dc6fe8909edf1::t_1709cd0291de55 1-45,47-249
+  s_4dc6fe8909edf1::t_ab0465b37be586 46
+assets/favicon.svg
+  s_4dc6fe8909edf1::t_bccae8442958bd 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4a3e8d23654c8ce6acfd721305b398ce8a83c39b",
+  "prompts": {},
+  "sessions": {
+    "s_4dc6fe8909edf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f82-e33a-7d60-82f3-3d7de6764f06",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "dedencLichKing <28124734+dedencLichKing@users.noreply.github.com>"
+    }
+  }
+}
